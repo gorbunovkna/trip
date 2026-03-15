@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Таиланд 2025 · Семейный отпуск</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ocean: #0B6E6E;
+  --ocean-light: #1A9B8A;
+  --ocean-pale: #5DD6C0;
+  --sand: #F5ECD7;
+  --sand-dark: #E8D5B0;
+  --night: #0D1B2A;
+  --night-soft: #162433;
+  --night-card: #1C2E40;
+  --coral: #E8604C;
+  --gold: #D4A843;
+  --gold-pale: #F0C96A;
+  --purple: #9B6BB5;
+  --white: #FFFFFF;
+  --text: rgba(255,255,255,0.88);
+  --text-muted: rgba(255,255,255,0.45);
+  --text-dim: rgba(255,255,255,0.25);
+  --border: rgba(255,255,255,0.07);
+  --border-hover: rgba(255,255,255,0.14);
+}
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--night);
+  color: var(--text);
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative;
+  padding: 40px 20px 32px;
+  overflow: hidden;
+  background: linear-gradient(155deg, #0B5A5A 0%, #0D1B2A 55%, #101828 100%);
+}
+.hero-glow {
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 280px; height: 280px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(26,155,138,0.22) 0%, transparent 65%);
+  pointer-events: none;
+}
+.hero-glow2 {
+  position: absolute;
+  bottom: -40px; left: -40px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212,168,67,0.1) 0%, transparent 65%);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--ocean-pale);
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  line-height: 1.05;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+.hero-title em { color: var(--gold); font-style: italic; }
+.hero-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  font-weight: 300;
+}
+.hero-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.65);
+}
+.chip.gold { background: rgba(212,168,67,0.12); border-color: rgba(212,168,67,0.3); color: var(--gold-pale); }
+.chip.teal { background: rgba(93,214,192,0.1); border-color: rgba(93,214,192,0.25); color: var(--ocean-pale); }
+
+/* ── BOTTOM NAV ── */
+.bottom-nav {
+  position: fixed;
+  bottom: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 100%; max-width: 480px;
+  background: rgba(13,27,42,0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid var(--border);
+  display: flex;
+  z-index: 100;
+}
+.nav-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 10px 4px 8px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: var(--text-dim);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  transition: color 0.2s;
+}
+.nav-btn.active { color: var(--ocean-pale); }
+.nav-icon { font-size: 18px; line-height: 1; }
+
+/* ── SECTIONS ── */
+.section { display: none; padding: 16px; }
+.section.active { display: block; }
+
+/* ── SECTION LABEL ── */
+.sec-label {
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--ocean-light);
+  margin-bottom: 14px;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+/* ── STATS ROW ── */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.stat {
+  background: var(--night-card);
+  border-radius: 12px;
+  padding: 12px 8px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: var(--gold);
+  line-height: 1;
+}
+.stat-lbl { font-size: 9px; color: var(--text-muted); margin-top: 3px; line-height: 1.3; }
+
+/* ── ROUTE SUMMARY ── */
+.route-flow {
+  background: var(--night-card);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  padding: 14px 16px;
+  margin-bottom: 20px;
+}
+.route-row {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 0;
+}
+.route-row::-webkit-scrollbar { display: none; }
+.route-stop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 60px;
+}
+.route-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.route-name { font-size: 10px; color: var(--text-muted); text-align: center; }
+.route-nights { font-size: 9px; color: var(--text-dim); }
+.route-arrow {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.15), rgba(255,255,255,0.05));
+  margin-bottom: 18px;
+  min-width: 20px;
+}
+
+/* ── DAY CARDS ── */
+.day-card {
+  background: var(--night-card);
+  border-radius: 16px;
+  margin-bottom: 10px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+.day-card.open { border-color: rgba(26,155,138,0.3); }
+.day-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 14px;
+  cursor: pointer;
+  user-select: none;
+}
+.day-badge {
+  min-width: 44px; height: 44px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.db-teal { background: linear-gradient(135deg, #0B5A5A, #1A9B8A); }
+.db-gold { background: linear-gradient(135deg, #8A6415, #D4A843); }
+.db-coral { background: linear-gradient(135deg, #8A3020, #E8604C); }
+.db-purple { background: linear-gradient(135deg, #5A3A70, #9B6BB5); }
+.db-ocean { background: linear-gradient(135deg, #083060, #1A6BB5); }
+.day-badge .d { font-size: 17px; font-weight: 700; line-height: 1; color: #fff; }
+.day-badge .lbl { font-size: 8px; opacity: 0.7; letter-spacing: 0.5px; color: #fff; }
+.day-info { flex: 1; min-width: 0; }
+.day-name { font-size: 13px; font-weight: 500; color: var(--white); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.day-date { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+.day-tag {
+  font-size: 10px; padding: 3px 8px;
+  border-radius: 10px; font-weight: 500;
+  white-space: nowrap; flex-shrink: 0;
+}
+.dt-tour { background: rgba(26,155,138,0.18); color: #5DD6C0; }
+.dt-beach { background: rgba(212,168,67,0.18); color: var(--gold-pale); }
+.dt-hotel { background: rgba(155,107,181,0.18); color: #C8A0F0; }
+.dt-activity { background: rgba(232,96,76,0.18); color: #F09080; }
+.dt-travel { background: rgba(255,255,255,0.1); color: var(--text-muted); }
+.dt-festival { background: rgba(212,168,67,0.25); color: var(--gold); }
+.chevron {
+  font-size: 11px; color: var(--text-dim);
+  transition: transform 0.25s;
+  flex-shrink: 0;
+}
+.day-card.open .chevron { transform: rotate(180deg); }
+
+.day-body {
+  border-top: 1px solid var(--border);
+  padding: 14px 14px 10px;
+  display: none;
+}
+.day-card.open .day-body { display: block; }
+
+/* ── TIMELINE ── */
+.tl { display: flex; flex-direction: column; }
+.tl-row { display: flex; gap: 10px; }
+.tl-left { display: flex; flex-direction: column; align-items: center; min-width: 48px; flex-shrink: 0; }
+.tl-time { font-size: 10px; color: var(--text-dim); text-align: right; width: 100%; padding-top: 4px; }
+.tl-dot-col { display: flex; flex-direction: column; align-items: center; }
+.tl-dot { width: 8px; height: 8px; border-radius: 50%; margin: 4px 0 0; flex-shrink: 0; }
+.tl-dot.on { background: var(--ocean-pale); }
+.tl-dot.off { background: rgba(255,255,255,0.18); }
+.tl-dot.gold { background: var(--gold); }
+.tl-line { width: 1px; flex: 1; min-height: 18px; background: rgba(255,255,255,0.07); margin-top: 3px; }
+.tl-right { flex: 1; padding-bottom: 14px; }
+.tl-title { font-size: 13px; font-weight: 500; color: var(--white); line-height: 1.35; }
+.tl-desc { font-size: 11.5px; color: var(--text-muted); margin-top: 3px; line-height: 1.55; }
+
+/* ── TRANSPORT CHIPS ── */
+.tr-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.tr-chip {
+  display: flex; align-items: center; gap: 5px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 5px 9px;
+  font-size: 11px; color: var(--text-muted);
+}
+
+/* ── TIP BOX ── */
+.tip {
+  background: rgba(212,168,67,0.07);
+  border-left: 2px solid rgba(212,168,67,0.5);
+  border-radius: 0 8px 8px 0;
+  padding: 9px 12px;
+  margin-top: 10px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+.tip strong { color: var(--gold-pale); font-weight: 500; }
+
+/* ── SPOTS SECTION ── */
+.spots-group { margin-bottom: 20px; }
+.spots-beach-title {
+  font-size: 13px; font-weight: 500;
+  color: var(--white);
+  margin-bottom: 10px;
+  display: flex; align-items: center; gap: 8px;
+}
+.spots-beach-title::after {
+  content: ''; flex: 1; height: 1px;
+  background: var(--border);
+}
+.spot-card {
+  background: var(--night-card);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  border: 1px solid var(--border);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.spot-icon { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+.spot-body { flex: 1; }
+.spot-name { font-size: 13px; font-weight: 500; color: var(--white); }
+.spot-desc { font-size: 11.5px; color: var(--text-muted); margin-top: 3px; line-height: 1.5; }
+.spot-meta {
+  display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap;
+}
+.spot-badge {
+  font-size: 10px; padding: 2px 7px;
+  border-radius: 6px; font-weight: 500;
+}
+.sb-free { background: rgba(93,214,192,0.12); color: var(--ocean-pale); }
+.sb-cheap { background: rgba(212,168,67,0.12); color: var(--gold-pale); }
+.sb-walk { background: rgba(255,255,255,0.07); color: var(--text-muted); }
+.sb-transport { background: rgba(155,107,181,0.12); color: #C8A0F0; }
+
+/* ── MAP SECTION ── */
+.map-container {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+  height: 360px;
+}
+.map-container iframe { width: 100%; height: 100%; border: none; display: block; }
+.map-legend {
+  background: var(--night-card);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 14px;
+  margin-bottom: 16px;
+}
+.legend-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px; color: var(--text-muted);
+}
+.legend-item:last-child { border-bottom: none; }
+.legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.legend-name { font-weight: 500; color: var(--text); }
+
+/* ── TRANSPORT SECTION ── */
+.tr-card {
+  background: var(--night-card);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  padding: 14px;
+  margin-bottom: 10px;
+}
+.tr-header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.tr-emoji { font-size: 24px; }
+.tr-title { font-size: 14px; font-weight: 500; color: var(--white); }
+.tr-sub { font-size: 11px; color: var(--text-muted); margin-top: 1px; }
+.tr-rows { display: flex; flex-direction: column; gap: 6px; }
+.tr-row-item {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 12px; padding: 5px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.tr-row-item:last-child { border-bottom: none; }
+.tr-route { color: var(--text-muted); }
+.tr-price { color: var(--gold-pale); font-weight: 500; }
+
+/* ── TIPS SECTION ── */
+.tip-card {
+  background: var(--night-card);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  padding: 14px;
+  margin-bottom: 10px;
+}
+.tip-card-header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.tip-card-icon { font-size: 22px; }
+.tip-card-title { font-size: 13px; font-weight: 500; color: var(--white); }
+.tip-card-body { font-size: 12px; color: var(--text-muted); line-height: 1.6; }
+.tip-card-body li { margin-left: 14px; margin-bottom: 4px; }
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 2px; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-eyebrow">Семейный отпуск · Апрель 2025</div>
+  <div class="hero-title">Тай&shy;ланд<br><em>Пхукет</em></div>
+  <div class="hero-sub">6 апреля — 17 апреля · 11 ночей</div>
+  <div class="hero-chips">
+    <span class="chip gold">👨‍👩‍👧 Семья + дочь 10 лет</span>
+    <span class="chip teal">Hotel de Karon · база</span>
+    <span class="chip">🛺 Бюджетный маршрут</span>
+  </div>
+</div>
+
+<!-- BOTTOM NAV -->
+<nav class="bottom-nav">
+  <button class="nav-btn active" onclick="showTab('days',this)">
+    <span class="nav-icon">📅</span>По дням
+  </button>
+  <button class="nav-btn" onclick="showTab('spots',this)">
+    <span class="nav-icon">📸</span>Локации
+  </button>
+  <button class="nav-btn" onclick="showTab('map',this)">
+    <span class="nav-icon">🗺️</span>Карта
+  </button>
+  <button class="nav-btn" onclick="showTab('transport',this)">
+    <span class="nav-icon">🚌</span>Транспорт
+  </button>
+  <button class="nav-btn" onclick="showTab('tips',this)">
+    <span class="nav-icon">💡</span>Советы
+  </button>
+</nav>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- TAB: DAYS -->
+<!-- ══════════════════════════════════════════════ -->
+<div id="tab-days" class="section active">
+
+  <div class="stats">
+    <div class="stat"><div class="stat-num">12</div><div class="stat-lbl">дней</div></div>
+    <div class="stat"><div class="stat-num">3</div><div class="stat-lbl">острова</div></div>
+    <div class="stat"><div class="stat-num">5</div><div class="stat-lbl">экскурсий</div></div>
+    <div class="stat"><div class="stat-num">4</div><div class="stat-lbl">пляжа</div></div>
+  </div>
+
+  <!-- Route flow -->
+  <div class="route-flow">
+    <div class="sec-label" style="margin-bottom:10px">Маршрут</div>
+    <div class="route-row">
+      <div class="route-stop">
+        <div class="route-dot" style="background:#1A9B8A"></div>
+        <div class="route-name">Карон</div>
+        <div class="route-nights">база</div>
+      </div>
+      <div class="route-arrow"></div>
+      <div class="route-stop">
+        <div class="route-dot" style="background:#5DD6C0"></div>
+        <div class="route-name">Пхи-Пхи</div>
+        <div class="route-nights">1 ночь</div>
+      </div>
+      <div class="route-arrow"></div>
+      <div class="route-stop">
+        <div class="route-dot" style="background:#D4A843"></div>
+        <div class="route-name">Рэйли</div>
+        <div class="route-nights">2 ночи</div>
+      </div>
+      <div class="route-arrow"></div>
+      <div class="route-stop">
+        <div class="route-dot" style="background:#E8604C"></div>
+        <div class="route-name">Патонг</div>
+        <div class="route-nights">1 ночь</div>
+      </div>
+      <div class="route-arrow"></div>
+      <div class="route-stop">
+        <div class="route-dot" style="background:#9B6BB5"></div>
+        <div class="route-name">Карон</div>
+        <div class="route-nights">финал</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-label">План по дням</div>
+
+  <!-- DAY 1 -->
+  <div class="day-card" id="dc1">
+    <div class="day-header" onclick="toggleDay('dc1')">
+      <div class="day-badge db-teal"><span class="d">1</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Прилёт · Карон Бич</div>
+        <div class="day-date">6 апреля, воскресенье</div>
+      </div>
+      <span class="day-tag dt-hotel">Заселение</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">день</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Прилёт в аэропорт Пхукета (HKT)</div>
+            <div class="tl-desc">Grab до Hotel de Karon (~400 THB, 40 мин). Заселение, отдых после перелёта.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">вечер</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Карон Бич · первый закат</div>
+            <div class="tl-desc">Пляж в 5 минутах от отеля. Ужин на Patak Road — множество ресторанов с морепродуктами.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">ночь</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Wat Karon — вечерняя прогулка</div>
+            <div class="tl-desc">Красивый храм в 10 мин пешком от отеля. Вечером подсветка, атмосферные фото. Бесплатно.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">📱 Grab из аэропорта ~400 THB</div>
+        <div class="tr-chip">🚶 Пляж и храм пешком</div>
+      </div>
+      <div class="tip"><strong>Совет:</strong> Купи SIM-карту в аэропорту — AIS или DTAC, безлимит ~300 THB. Нужна для Grab и Google Maps.</div>
+    </div>
+  </div>
+
+  <!-- DAY 2 -->
+  <div class="day-card" id="dc2">
+    <div class="day-header" onclick="toggleDay('dc2')">
+      <div class="day-badge db-gold"><span class="d">2</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Ката Бич + смотровые</div>
+        <div class="day-date">7 апреля, понедельник</div>
+      </div>
+      <span class="day-tag dt-beach">Пляж</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">8:30</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Karon Viewpoint · панорама трёх пляжей</div>
+            <div class="tl-desc">Лучшая смотровая Пхукета: Карон, Ката и Ката Нои в одном кадре. Ранним утром почти нет туристов — идеально для фото. Сонгтэо ~50 THB или 15 мин пешком вверх. Бесплатно.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">10:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Ката Нои Вьюпойнт</div>
+            <div class="tl-desc">Маленькая смотровая с кафе по дороге вниз к Ката. Уютный вид на дикий пляж Ката Нои. Бесплатно.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">11:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Ката Бич · купание и обед</div>
+            <div class="tl-desc">Белый песок, волны, аренда шезлонгов ~200 THB. Обед в ресторане на пляже. Снорклинг у правой части пляжа.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">15:00</div><div class="tl-dot-col"><div class="tl-dot off"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Wat Kitti Sangkharam</div>
+            <div class="tl-desc">Китайский храм 1832 года прямо у пляжа Ката. Тихое нетуристическое место, красивые детали. Бесплатно.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">вечер</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Kata Night Market</div>
+            <div class="tl-desc">Уличная еда, кокосовое мороженое, сувениры. Отличная атмосфера для семейного вечера. Работает с 12 до 23.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">🛺 Сонгтэо Карон→Ката ~50 THB</div>
+        <div class="tr-chip">🚶 Вьюпойнт пешком 15 мин</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 3 -->
+  <div class="day-card" id="dc3">
+    <div class="day-header" onclick="toggleDay('dc3')">
+      <div class="day-badge db-teal"><span class="d">3</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Слоны · Wat Chalong</div>
+        <div class="day-date">8 апреля, вторник</div>
+      </div>
+      <span class="day-tag dt-activity">Активность</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">8:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Пикап от отеля · Elephant Jungle Sanctuary</div>
+            <div class="tl-desc">Этичный заповедник (рейтинг 4.7, 6000+ отзывов). Кормление арбузами, купание в грязи, прогулка по джунглям. Вегетарианский обед включён.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">13:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Wat Chalong · главный храм Пхукета</div>
+            <div class="tl-desc">Огромный комплекс, пагода с фресками, можно подняться наверх. Красивые фото для дочки. Grab от заповедника ~150 THB. Бесплатно.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">15:30</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Возвращение · отдых на Кароне</div>
+            <div class="tl-desc">Купание на пляже у отеля. Тайский массаж ~300 THB/час.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">🚐 Пикап включён в тур</div>
+        <div class="tr-chip">📱 Grab к Wat Chalong ~150 THB</div>
+      </div>
+      <div class="tip"><strong>Бронируйте заранее:</strong> elephantjunglesanctuary.com — места расходятся быстро. Работает пн–вс 9:00–16:00.</div>
+    </div>
+  </div>
+
+  <!-- DAY 4 -->
+  <div class="day-card" id="dc4">
+    <div class="day-header" onclick="toggleDay('dc4')">
+      <div class="day-badge db-ocean"><span class="d">4</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Паром · Острова Пхи-Пхи</div>
+        <div class="day-date">9 апреля, среда</div>
+      </div>
+      <span class="day-tag dt-tour">Острова</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">8:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Сонгтэо до пирса Раcада / Карон</div>
+            <div class="tl-desc">Паром отправляется ~9:00 с пирса Rassada Pier. ~50–80 THB на сонгтэо до пирса.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">9:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Паром Пхукет → Пхи-Пхи Дон</div>
+            <div class="tl-desc">~2 часа в пути. Билет ~350 THB/чел (Raja Ferry или Andaman Wave Master). Виды на море, можно сидеть на палубе.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">11:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Заселение в гестхаус на Тонсай</div>
+            <div class="tl-desc">Рекомендуем район Tonsai Village — центр острова, всё пешком. Бюджет ~800–1500 THB/ночь за комнату.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">13:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Вьюпойнт Пхи-Пхи 1 и 2 · иконическая панорама</div>
+            <div class="tl-desc">Подъём ~30–40 мин, крутые ступени. Вход 50 THB. Вид на оба залива одновременно — одно из лучших фото Таиланда. Для дочки — как приключение!</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">вечер</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Закат с Loh Dalum Beach + ужин</div>
+            <div class="tl-desc">Пляж с видом на закат прямо в деревне. Ужин в одном из ресторанов Тонсай — свежие морепродукты.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">🛺 Сонгтэо до пирса ~70 THB</div>
+        <div class="tr-chip">⛴️ Паром ~350 THB/чел</div>
+        <div class="tr-chip">🚶 На острове только пешком</div>
+      </div>
+      <div class="tip"><strong>Важно:</strong> Берите средство от укачивания на паром — особенно для дочки. На пути к вьюпойнту возьмите воду и удобную обувь.</div>
+    </div>
+  </div>
+
+  <!-- DAY 5 -->
+  <div class="day-card" id="dc5">
+    <div class="day-header" onclick="toggleDay('dc5')">
+      <div class="day-badge db-ocean"><span class="d">5</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Майя Бэй · Паром на Рэйли</div>
+        <div class="day-date">10 апреля, четверг</div>
+      </div>
+      <span class="day-tag dt-tour">Острова</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">7:30</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Лодка-такси до Майя Бэй</div>
+            <div class="tl-desc">Нанять longtail boat с Тонсай — ~1500 THB за лодку туда-обратно. С другими туристами выйдет дешевле. Парк открывается в 8:00 — плывите с утра, пока нет толп. Вход 400 THB/чел.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">9:30</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Возврат, чекаут и сборы</div>
+            <div class="tl-desc">Возврат в Тонсай, выселение из гестхауса. Оставить вещи на стойке до отплытия.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">11:30</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Паром Пхи-Пхи → Краби / Ао Нанг</div>
+            <div class="tl-desc">Несколько рейсов в день. Билет ~300–400 THB. В пути ~1,5 часа. Прибытие в Ао Нанг.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">13:30</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Longtail boat Ао Нанг → Рэйли Вест</div>
+            <div class="tl-desc">Короткая поездка ~15 мин, 100–150 THB/чел. Прибываете в Рэйли — только лодкой, дорог нет. Заселение.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">вечер</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Знакомство с Рэйли · Phra Nang Beach</div>
+            <div class="tl-desc">Закат на пляже Пра Нанг — один из красивейших в Таиланде. 15 мин пешком от Рэйли Вест. Скалы из воды, прозрачная вода.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">🚤 Longtail до Майя Бэй ~1500 THB лодка</div>
+        <div class="tr-chip">⛴️ Паром Пхи-Пхи→Краби ~350 THB</div>
+        <div class="tr-chip">🚤 Лодка на Рэйли ~150 THB</div>
+      </div>
+      <div class="tip"><strong>После 18:00</strong> лодки на Рэйли берут доплату 50 THB. Приплывайте засветло.</div>
+    </div>
+  </div>
+
+  <!-- DAY 6 -->
+  <div class="day-card" id="dc6">
+    <div class="day-header" onclick="toggleDay('dc6')">
+      <div class="day-badge db-gold"><span class="d">6</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Рэйли · Пещеры и скалы</div>
+        <div class="day-date">11 апреля, пятница</div>
+      </div>
+      <span class="day-tag dt-beach">Рэйли</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">8:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Phra Nang Beach на рассвете</div>
+            <div class="tl-desc">Ранним утром пляж почти пустой. Лучшее время для фото — скалы, бирюза, тишина. Уходить нужно до 10 утра — потом лодки с туристами.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">9:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Princess Cave · пещера морской богини</div>
+            <div class="tl-desc">Рядом с Пра Нанг — мистическая пещера с подношениями рыбаков. Интересно объяснить дочке тайские традиции. Бесплатно.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">10:30</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Сталактитовая пещера · тропа Рэйли</div>
+            <div class="tl-desc">На тропе между Рэйли Ист и Пра Нанг — природные сталактиты, корни деревьев, обезьяны и вараны. Бесплатно, 10 мин.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">12:00</div><div class="tl-dot-col"><div class="tl-dot off"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Обед и купание на Рэйли Вест</div>
+            <div class="tl-desc">Рестораны прямо на пляже. Вода чистая, можно плавать с жилетом.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">15:00</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">East Railay Viewpoint (опционально)</div>
+            <div class="tl-desc">Крутой подъём по скале с верёвками — вид на лагуну сверху. Только для тех, кто готов к приключению! Нужна закрытая обувь.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">🚶 Всё пешком по острову</div>
+      </div>
+      <div class="tip"><strong>Обезьяны на Рэйли</strong> воруют еду прямо из рук. Не держите пакеты открытыми — особенно следите за дочкой рядом с ними.</div>
+    </div>
+  </div>
+
+  <!-- DAY 7 -->
+  <div class="day-card" id="dc7">
+    <div class="day-header" onclick="toggleDay('dc7')">
+      <div class="day-badge db-gold"><span class="d">7</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Рэйли · Отдых и отплытие</div>
+        <div class="day-date">12 апреля, суббота</div>
+      </div>
+      <span class="day-tag dt-beach">Рэйли</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">утро</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Свободное утро на Рэйли</div>
+            <div class="tl-desc">Последнее купание, прогулка по пляжу. Рэйли Ист — мангровые деревья и скалолазание для зрителей.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">12:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Лодка Рэйли → Ао Нанг → автобус на Пхукет</div>
+            <div class="tl-desc">Лодка до Ао Нанг 150 THB. Оттуда минибас или такси до Пхукета ~350–500 THB. Путь ~2–2,5 часа.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">15:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Заселение в Patong Resort</div>
+            <div class="tl-desc">Отель с хорошей территорией и бассейном прямо у пляжа Патонг. 3 выхода: к пляжу, на Бангла Роуд, на вторую улицу.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">вечер</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Патонг · первый вечер</div>
+            <div class="tl-desc">Закат с Patong Sunset Viewpoint (скалы в северной части пляжа). Ужин на Бангла Роуд.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">🚤 Лодка Рэйли→Ао Нанг ~150 THB</div>
+        <div class="tr-chip">🚐 Минибас до Пхукета ~400 THB</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 8 -->
+  <div class="day-card" id="dc8">
+    <div class="day-header" onclick="toggleDay('dc8')">
+      <div class="day-badge db-coral"><span class="d">8</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Патонг · Биг Будда</div>
+        <div class="day-date">13 апреля, воскресенье</div>
+      </div>
+      <span class="day-tag dt-beach">Патонг</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">9:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Биг Будда · белая статуя 45 м</div>
+            <div class="tl-desc">Grab ~150 THB из Патонга. Вид на весь Пхукет, Андаманское море и три пляжа. Бесплатно. Оденьтесь скромно — плечи и колени закрыты.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">11:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Патонг Бич · весь день</div>
+            <div class="tl-desc">3 км пляжа. Парасейлинг, бананboat, водные горки. Бассейн в отеле. Прогулка вдоль берега.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">17:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Patong Sunset Viewpoint</div>
+            <div class="tl-desc">Скалы в северной части пляжа — закат, крабы, морские птицы. Необычные фото. Бесплатно, 15 мин пешком.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">вечер</div><div class="tl-dot-col"><div class="tl-dot gold"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">🎉 Сонгкран начинается! Первый день</div>
+            <div class="tl-desc">13 апреля — начало тайского Нового года. На улицах начинаются водные бои. Приготовьте водяные пистолеты, спрячьте документы в отеле!</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">📱 Grab до Биг Будды ~150 THB</div>
+        <div class="tr-chip">🚶 Патонг пешком</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 9 -->
+  <div class="day-card" id="dc9">
+    <div class="day-header" onclick="toggleDay('dc9')">
+      <div class="day-badge db-coral"><span class="d">9</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Сонгкран 🎉 + Чекаут</div>
+        <div class="day-date">14 апреля, понедельник</div>
+      </div>
+      <span class="day-tag dt-festival">Праздник</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">утро</div><div class="tl-dot-col"><div class="tl-dot gold"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Сонгкран на улицах Патонга</div>
+            <div class="tl-desc">Пик праздника 13–15 апреля. Весь Патонг — огромный водный бой! Купите водяные пистолеты (50–100 THB), оденьтесь в яркое. Дочке понравится!</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">12:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Чекаут из Patong Resort</div>
+            <div class="tl-desc">Сонгтэо или Grab обратно в Hotel de Karon (~200 THB). Возвращение на базу.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">вечер</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Отдых на Кароне</div>
+            <div class="tl-desc">Спокойный пляж, массаж. Карон значительно тише Патонга.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">🛺 Сонгтэо Патонг→Карон ~60 THB</div>
+      </div>
+      <div class="tip"><strong>Сонгкран:</strong> Телефон, документы, деньги — всё в водонепроницаемый пакет! На улице всё будет мокрое.</div>
+    </div>
+  </div>
+
+  <!-- DAY 10 -->
+  <div class="day-card" id="dc10">
+    <div class="day-header" onclick="toggleDay('dc10')">
+      <div class="day-badge db-purple"><span class="d">10</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Пляж с самолётами · Old Town</div>
+        <div class="day-date">15 апреля, вторник</div>
+      </div>
+      <span class="day-tag dt-activity">Активность</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">9:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Mai Khao Beach · самолёты над головой</div>
+            <div class="tl-desc">Сонгтэо или Grab (~400 THB). Самолёты заходят на посадку в 20–30 м над пляжем! Открыт с 6:00. Лучшее время — утро. Бесплатно.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">12:00</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Phuket Old Town · сино-португальские кварталы</div>
+            <div class="tl-desc">По дороге обратно — цветные колониальные дома, стрит-арт, кафе, сувениры. Лучшая фотозона Пхукета. Бесплатно. Grab из Май Кхао ~300 THB.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">вечер</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Возвращение на Карон</div>
+            <div class="tl-desc">Сонгтэо или Grab из Old Town ~100 THB. Ужин у отеля.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">📱 Grab до Май Кхао ~400 THB</div>
+        <div class="tr-chip">📱 Grab Old Town→Карон ~100 THB</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 11 -->
+  <div class="day-card" id="dc11">
+    <div class="day-header" onclick="toggleDay('dc11')">
+      <div class="day-badge db-teal"><span class="d">11</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Свободный день · Карон</div>
+        <div class="day-date">16 апреля, среда</div>
+      </div>
+      <span class="day-tag dt-beach">Отдых</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">весь день</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Карон Бич · последние дни</div>
+            <div class="tl-desc">Длинный спокойный пляж. Каяк, серфинг, снорклинг у рифа. Тайский массаж ~300 THB/час.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">вечер</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Прощальный ужин</div>
+            <div class="tl-desc">Лучший ресторан в Кароне. Том-ям, краб с перцем, манго стики. Закат напоследок.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tip"><strong>Сборы:</strong> Упакуйте чемоданы вечером — вылет завтра. Трансфер заказать через отель или Grab (~400–600 THB).</div>
+    </div>
+  </div>
+
+  <!-- DAY 12 -->
+  <div class="day-card" id="dc12">
+    <div class="day-header" onclick="toggleDay('dc12')">
+      <div class="day-badge db-purple"><span class="d">12</span><span class="lbl">день</span></div>
+      <div class="day-info">
+        <div class="day-name">Вылет домой</div>
+        <div class="day-date">17 апреля, четверг</div>
+      </div>
+      <span class="day-tag dt-travel">Перелёт</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">утро</div><div class="tl-dot-col"><div class="tl-dot on"></div><div class="tl-line"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Чекаут из Hotel de Karon</div>
+            <div class="tl-desc">Стандартный чекаут в 12:00. При позднем вылете можно попросить поздний или оставить вещи.</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-left"><div class="tl-time">аэропорт</div><div class="tl-dot-col"><div class="tl-dot off"></div></div></div>
+          <div class="tl-right">
+            <div class="tl-title">Grab до аэропорта HKT · ~40 мин</div>
+            <div class="tl-desc">В аэропорту последние покупки: тайские специи, кофе, чай — хорошие и недорогие сувениры.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-row">
+        <div class="tr-chip">📱 Grab до HKT ~400–600 THB</div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /tab-days -->
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- TAB: SPOTS -->
+<!-- ══════════════════════════════════════════════ -->
+<div id="tab-spots" class="section">
+  <div class="sec-label">Фото-локации и достопримечательности</div>
+
+  <!-- KARON -->
+  <div class="spots-group">
+    <div class="spots-beach-title">📍 Карон Бич</div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🏔️</div>
+      <div class="spot-body">
+        <div class="spot-name">Karon Viewpoint</div>
+        <div class="spot-desc">Панорама трёх пляжей сразу — Карон, Ката, Ката Нои. Лучшая смотровая Пхукета. 14 000+ отзывов, рейтинг 4.6. Лучшее фото острова.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-walk">15 мин пешком вверх</span>
+          <span class="spot-badge sb-transport">Сонгтэо ~50 THB</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🛕</div>
+      <div class="spot-body">
+        <div class="spot-name">Wat Karon (Wat Suwannakiri)</div>
+        <div class="spot-desc">Красивый буддийский храм в 10 мин от отеля. Статуя Будды из чёрного сапфира. Вечером красивая подсветка. Рейтинг 4.6.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-walk">10 мин пешком</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">⛩️</div>
+      <div class="spot-body">
+        <div class="spot-name">Wat Chalong</div>
+        <div class="spot-desc">Главный буддийский храм Пхукета. Огромный комплекс с пагодой — можно подняться, красивые фрески. 17 000 отзывов, рейтинг 4.6. ~15 мин на Grab.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-transport">Grab ~100 THB</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KATA -->
+  <div class="spots-group">
+    <div class="spots-beach-title">📍 Ката Бич</div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🌅</div>
+      <div class="spot-body">
+        <div class="spot-name">Kata Noi Viewpoint</div>
+        <div class="spot-desc">Смотровая с кафе над пляжем Ката Нои. Отличный вид на закат. По дороге между Karon Viewpoint и Катой. Рейтинг 4.5.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-walk">По дороге от Karon VP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🏯</div>
+      <div class="spot-body">
+        <div class="spot-name">Wat Kitti Sangkharam</div>
+        <div class="spot-desc">Тихий китайский храм 1832 года прямо у пляжа Ката. Нетуристическое место, красивые детали. Снимать обувь у входа. Рейтинг 4.5.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-walk">5 мин от пляжа</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🌙</div>
+      <div class="spot-body">
+        <div class="spot-name">Kata Night Market</div>
+        <div class="spot-desc">Вечерний рынок с едой, сувенирами, музыкой. Менее людный чем на Патонге, уютная атмосфера. Работает ежедневно с 12 до 23.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Вход бесплатно</span>
+          <span class="spot-badge sb-transport">Сонгтэо ~50 THB</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PATONG -->
+  <div class="spots-group">
+    <div class="spots-beach-title">📍 Патонг</div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🪨</div>
+      <div class="spot-body">
+        <div class="spot-name">Patong Sunset Viewpoint</div>
+        <div class="spot-desc">Скалы в северной части пляжа Патонг. Крабы, морские птицы, гнёзда в скалах. Красивые фото на закате. Рейтинг 4.7.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-walk">15 мин пешком по пляжу</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🕌</div>
+      <div class="spot-body">
+        <div class="spot-name">Биг Будда (Big Buddha)</div>
+        <div class="spot-desc">Белая статуя 45 м на холме. Вид на весь Пхукет и три пляжа. Одно из самых фотографируемых мест острова. ~20 мин на Grab.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-transport">Grab ~150 THB</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🏘️</div>
+      <div class="spot-body">
+        <div class="spot-name">Phuket Old Town</div>
+        <div class="spot-desc">Сино-португальская архитектура — цветные колониальные дома, стрит-арт, кафе. Лучшая городская фотолокация Пхукета. ~20 мин на Grab.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-transport">Grab ~200 THB</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PHI PHI -->
+  <div class="spots-group">
+    <div class="spots-beach-title">📍 Острова Пхи-Пхи</div>
+
+    <div class="spot-card">
+      <div class="spot-icon">⛰️</div>
+      <div class="spot-body">
+        <div class="spot-name">Phi Phi Viewpoint 1 и 2</div>
+        <div class="spot-desc">Иконическая панорама острова — оба залива в одном кадре. Подъём 30–40 мин по ступеням. Рейтинг 4.6, 5500 отзывов. Открывается в 5:30!</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-cheap">Вход 50 THB</span>
+          <span class="spot-badge sb-walk">30–40 мин подъём</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🏖️</div>
+      <div class="spot-body">
+        <div class="spot-name">Maya Bay · бухта Майя Бэй</div>
+        <div class="spot-desc">Пляж из фильма «Пляж» с Ди Каприо. Бирюзовая лагуна, отвесные скалы. Только лодкой. Парк открывается в 8:00 — плывите рано!</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-cheap">Вход 400 THB</span>
+          <span class="spot-badge sb-transport">Longtail ~1500 THB/лодка</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🌇</div>
+      <div class="spot-body">
+        <div class="spot-name">Loh Dalum Beach · закат</div>
+        <div class="spot-desc">Пляж в деревне Тонсай — спокойный залив, вид на закат. Прямо от гестхауса. Рестораны рядом.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-walk">Прямо в деревне</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RAILAY -->
+  <div class="spots-group">
+    <div class="spots-beach-title">📍 Рэйли / Краби</div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🌊</div>
+      <div class="spot-body">
+        <div class="spot-name">Phra Nang Beach</div>
+        <div class="spot-desc">Один из красивейших пляжей мира. Скалы из воды, прозрачная вода, мягкий белый песок. Рейтинг 4.7, 4500 отзывов. 15 мин пешком от Рэйли Вест.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-walk">15 мин пешком</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🗿</div>
+      <div class="spot-body">
+        <div class="spot-name">Princess Cave · пещера богини</div>
+        <div class="tl-desc"></div>
+        <div class="spot-desc">Мистическая пещера с подношениями рыбаков рядом с Пра Нанг. Культурная достопримечательность. Рейтинг 4.6, 7000 отзывов.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-walk">Рядом с Phra Nang</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🦎</div>
+      <div class="spot-body">
+        <div class="spot-name">Тропа сталактитов</div>
+        <div class="spot-desc">Природная тропа между Рэйли Ист и Пра Нанг — сталактиты, корни деревьев, обезьяны, вараны. Необычные фото в джунглях. Рейтинг 4.7.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-walk">10 мин по тропе</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-icon">🧗</div>
+      <div class="spot-body">
+        <div class="spot-name">East Railay Viewpoint</div>
+        <div class="spot-desc">Крутой подъём по скале с верёвками — вид на скрытую лагуну сверху. Только в закрытой обуви! Рейтинг 4.7. Для взрослых, дочка наблюдает снизу.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-walk">Крутой подъём</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAI KHAO -->
+  <div class="spots-group">
+    <div class="spots-beach-title">📍 Северный Пхукет</div>
+
+    <div class="spot-card">
+      <div class="spot-icon">✈️</div>
+      <div class="spot-body">
+        <div class="spot-name">Mai Khao · пляж самолётов</div>
+        <div class="spot-desc">Самолёты заходят на посадку в 20–30 м над головой! Уникальные фото, которых нет нигде ещё. Открыт 6:00–18:30. Рейтинг 4.6, 2000 отзывов.</div>
+        <div class="spot-meta">
+          <span class="spot-badge sb-free">Бесплатно</span>
+          <span class="spot-badge sb-transport">Grab ~400 THB</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /tab-spots -->
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- TAB: MAP -->
+<!-- ══════════════════════════════════════════════ -->
+<div id="tab-map" class="section">
+  <div class="sec-label">Все точки на карте</div>
+
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m54!1m12!1m3!1d507665.95!2d98.2!3d7.95!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m39!3e0!4m5!1s0x30502611273c4de7%3A0xd36c4bd7654d3d8c!2sHotel%20de%20Karon!3m2!1d7.849785!2d98.295364!4m5!1s0x30502910abf61585%3A0x895240d4a81bd4fa!2sKata%20Beach!3m2!1d7.8206945!2d98.2976473!4m5!1s0x304ede8ba2a2fcab%3A0x61f02d870a1d1c4d!2sKaron%20Viewpoint!3m2!1d7.7973175!2d98.3021487!4m5!1s0x30502db69d63c7df%3A0x617d59a28f60f3bb!2sPhi%20Phi%20Viewpoint!3m2!1d7.7424967!2d98.7769263!4m5!1s0x3051efab9bbf60e9%3A0x61614afec52148c3!2sRailay%20Beach!3m2!1d8.011711!2d98.837776!4m5!1s0x3046244abf68e44d!2sMai%20Khao%20Airplane%20Beach!3m2!1d8.1210198!2d98.3019562!5e0!3m2!1sru!2sth!4v1"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <div class="map-legend">
+    <div class="sec-label" style="margin-bottom:10px">Легенда точек</div>
+    <div class="legend-item">
+      <div class="legend-dot" style="background:#1A9B8A"></div>
+      <div><span class="legend-name">Hotel de Karon</span> — основная база, 11 ночей</div>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot" style="background:#D4A843"></div>
+      <div><span class="legend-name">Ката Бич + Karon Viewpoint</span> — день 2</div>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot" style="background:#E8604C"></div>
+      <div><span class="legend-name">Elephant Jungle Sanctuary</span> — день 3</div>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot" style="background:#5DD6C0"></div>
+      <div><span class="legend-name">Острова Пхи-Пхи</span> — дни 4–5, ночёвка</div>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot" style="background:#F0C96A"></div>
+      <div><span class="legend-name">Рэйли Бич + Пра Нанг</span> — дни 5–7, 2 ночи</div>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot" style="background:#9B6BB5"></div>
+      <div><span class="legend-name">Патонг + Биг Будда</span> — дни 7–9, ночёвка</div>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot" style="background:#ffffff"></div>
+      <div><span class="legend-name">Mai Khao · самолёты</span> — день 10</div>
+    </div>
+  </div>
+</div><!-- /tab-map -->
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- TAB: TRANSPORT -->
+<!-- ══════════════════════════════════════════════ -->
+<div id="tab-transport" class="section">
+  <div class="sec-label">Транспорт и цены</div>
+
+  <div class="tr-card">
+    <div class="tr-header">
+      <div class="tr-emoji">🛺</div>
+      <div>
+        <div class="tr-title">Сонгтэо (красные маршрутки)</div>
+        <div class="tr-sub">Основной транспорт между пляжами Пхукета</div>
+      </div>
+    </div>
+    <div class="tr-rows">
+      <div class="tr-row-item"><span class="tr-route">Карон ↔ Ката</span><span class="tr-price">50 THB</span></div>
+      <div class="tr-row-item"><span class="tr-route">Карон ↔ Патонг</span><span class="tr-price">50–60 THB</span></div>
+      <div class="tr-row-item"><span class="tr-route">Карон ↔ Пхукет Таун</span><span class="tr-price">40 THB</span></div>
+      <div class="tr-row-item"><span class="tr-route">Карон → Karon Viewpoint</span><span class="tr-price">50 THB</span></div>
+    </div>
+  </div>
+
+  <div class="tr-card">
+    <div class="tr-header">
+      <div class="tr-emoji">📱</div>
+      <div>
+        <div class="tr-title">Grab (приложение)</div>
+        <div class="tr-sub">Фиксированная цена, без торга. Скачать заранее.</div>
+      </div>
+    </div>
+    <div class="tr-rows">
+      <div class="tr-row-item"><span class="tr-route">Аэропорт HKT → Карон</span><span class="tr-price">~400 THB</span></div>
+      <div class="tr-row-item"><span class="tr-route">Карон → Wat Chalong</span><span class="tr-price">~100 THB</span></div>
+      <div class="tr-row-item"><span class="tr-route">Карон → Биг Будда</span><span class="tr-price">~150 THB</span></div>
+      <div class="tr-row-item"><span class="tr-route">Карон → Май Кхао</span><span class="tr-price">~400 THB</span></div>
+      <div class="tr-row-item"><span class="tr-route">Карон → Old Town</span><span class="tr-price">~200 THB</span></div>
+      <div class="tr-row-item"><span class="tr-route">Патонг ↔ Карон</span><span class="tr-price">~150 THB</span></div>
+    </div>
+  </div>
+
+  <div class="tr-card">
+    <div class="tr-header">
+      <div class="tr-emoji">⛴️</div>
+      <div>
+        <div class="tr-title">Паромы на острова</div>
+        <div class="tr-sub">Raja Ferry, Andaman Wave Master</div>
+      </div>
+    </div>
+    <div class="tr-rows">
+      <div class="tr-row-item"><span class="tr-route">Пхукет → Пхи-Пхи Дон</span><span class="tr-price">~350 THB/чел</span></div>
+      <div class="tr-row-item"><span class="tr-route">Пхи-Пхи → Краби/Ао Нанг</span><span class="tr-price">~350 THB/чел</span></div>
+      <div class="tr-row-item"><span class="tr-route">Время в пути Пхукет→Пхи-Пхи</span><span class="tr-price">~2 ч</span></div>
+      <div class="tr-row-item"><span class="tr-route">Время Пхи-Пхи→Краби</span><span class="tr-price">~1.5 ч</span></div>
+    </div>
+  </div>
+
+  <div class="tr-card">
+    <div class="tr-header">
+      <div class="tr-emoji">🚤</div>
+      <div>
+        <div class="tr-title">Longtail boats (лодки)</div>
+        <div class="tr-sub">На Рэйли и Майя Бэй</div>
+      </div>
+    </div>
+    <div class="tr-rows">
+      <div class="tr-row-item"><span class="tr-route">Ао Нанг → Рэйли Вест</span><span class="tr-price">100–150 THB/чел</span></div>
+      <div class="tr-row-item"><span class="tr-route">Рэйли → Ао Нанг</span><span class="tr-price">100–150 THB/чел</span></div>
+      <div class="tr-row-item"><span class="tr-route">После 18:00 доплата</span><span class="tr-price">+50 THB</span></div>
+      <div class="tr-row-item"><span class="tr-route">Тонсай → Майя Бэй (аренда)</span><span class="tr-price">~1500 THB/лодка</span></div>
+    </div>
+  </div>
+
+  <div class="tr-card">
+    <div class="tr-header">
+      <div class="tr-emoji">🚐</div>
+      <div>
+        <div class="tr-title">Минибас / шаттл</div>
+        <div class="tr-sub">Краби ↔ Пхукет</div>
+      </div>
+    </div>
+    <div class="tr-rows">
+      <div class="tr-row-item"><span class="tr-route">Ао Нанг → Пхукет</span><span class="tr-price">~350–500 THB</span></div>
+      <div class="tr-row-item"><span class="tr-route">Время в пути</span><span class="tr-price">~2–2.5 ч</span></div>
+    </div>
+  </div>
+
+  <div class="tip"><strong>Совет:</strong> Сонгтэо останавливаются по требованию — машите рукой. Направление и цену уточняйте у водителя перед посадкой. Grab не работает на островах и в Кроби — только лодки и пешком.</div>
+</div><!-- /tab-transport -->
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- TAB: TIPS -->
+<!-- ══════════════════════════════════════════════ -->
+<div id="tab-tips" class="section">
+  <div class="sec-label">Советы и важная информация</div>
+
+  <div class="tip-card">
+    <div class="tip-card-header"><div class="tip-card-icon">📱</div><div class="tip-card-title">По прилёту — сразу сделать</div></div>
+    <div class="tip-card-body">
+      <ul>
+        <li>Купи SIM-карту в аэропорту: AIS или DTAC, безлимит ~300 THB</li>
+        <li>Скачай Grab — такси с фиксированной ценой</li>
+        <li>Скачай офлайн-карту Пхукета в Google Maps</li>
+        <li>Включи уведомления о курсе бата — 1 EUR ≈ 38 THB</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tip-card">
+    <div class="tip-card-header"><div class="tip-card-icon">🎉</div><div class="tip-card-title">Сонгкран 13–15 апреля</div></div>
+    <div class="tip-card-body">
+      <ul>
+        <li>Тайский Новый год — главный праздник года. Везде водные бои</li>
+        <li>Телефон, документы, деньги — в водонепроницаемый пакет!</li>
+        <li>Купи водяной пистолет на рынке (~50–100 THB)</li>
+        <li>Дочке очень понравится — весело и безопасно</li>
+        <li>Некоторые магазины закрыты 13–15 апреля</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tip-card">
+    <div class="tip-card-header"><div class="tip-card-icon">🛕</div><div class="tip-card-title">Правила посещения храмов</div></div>
+    <div class="tip-card-body">
+      <ul>
+        <li>Плечи и колени должны быть закрыты (у входа часто дают ткань)</li>
+        <li>Снимать обувь перед входом</li>
+        <li>Не поворачиваться спиной к Будде при фото</li>
+        <li>Говорить тихо, не шуметь</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tip-card">
+    <div class="tip-card-header"><div class="tip-card-icon">🌊</div><div class="tip-card-title">Безопасность на воде</div></div>
+    <div class="tip-card-body">
+      <ul>
+        <li>Всегда жилет для дочки на лодках и снорклинге</li>
+        <li>Красный флаг на пляже — купаться запрещено</li>
+        <li>Апрель — спокойный сезон, волн почти нет</li>
+        <li>На Рэйли обезьяны воруют еду — не провоцировать</li>
+        <li>От укачивания на пароме — взять таблетки заранее</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tip-card">
+    <div class="tip-card-header"><div class="tip-card-icon">💰</div><div class="tip-card-title">Деньги и бюджет</div></div>
+    <div class="tip-card-body">
+      <ul>
+        <li>1 EUR ≈ 38 THB (апрель 2025, уточняй курс)</li>
+        <li>Снять баты лучше в банкомате Bangkok Bank (меньше комиссия)</li>
+        <li>На пляжах и рынках торговаться можно и нужно</li>
+        <li>Обед в локальном кафе: 80–150 THB</li>
+        <li>Кокос на пляже: 50–80 THB</li>
+        <li>Тайский массаж: 300 THB/час</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tip-card">
+    <div class="tip-card-header"><div class="tip-card-icon">🎒</div><div class="tip-card-title">Что взять на острова</div></div>
+    <div class="tip-card-body">
+      <ul>
+        <li>Водонепроницаемый чехол для телефона</li>
+        <li>Жилет для плавания (дочка)</li>
+        <li>Пляжная обувь с закрытым носом (скалы, тропы)</li>
+        <li>Солнцезащитный крем SPF 50+</li>
+        <li>Таблетки от укачивания на паром</li>
+        <li>Репеллент от комаров</li>
+        <li>Небольшой рюкзак-гидропак для вьюпойнтов</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tip-card">
+    <div class="tip-card-header"><div class="tip-card-icon">📸</div><div class="tip-card-title">Лучшее время для фото</div></div>
+    <div class="tip-card-body">
+      <ul>
+        <li>Karon Viewpoint: раннее утро 8:00–9:00, минимум туристов</li>
+        <li>Phra Nang Beach: до 10:00 утра, потом лодки с туристами</li>
+        <li>Phi Phi Viewpoint: 5:30–7:00 рассвет (вход с открытия!)</li>
+        <li>Mai Khao самолёты: расписание рейсов заранее в Flightradar24</li>
+        <li>Закаты везде: 18:30–19:00</li>
+      </ul>
+    </div>
+  </div>
+
+</div><!-- /tab-tips -->
+
+<script>
+function showTab(name, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  btn.classList.add('active');
+}
+
+function toggleDay(id) {
+  const card = document.getElementById(id);
+  card.classList.toggle('open');
+}
+
+// Open first day card by default
+document.getElementById('dc1').classList.add('open');
+</script>
+</body>
+</html>
